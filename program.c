@@ -3,6 +3,6 @@ int main()
 {
 int a,b,c;
 a=b+c;
-printf("addition of two numbers is");
+printf("addition of two numbers is:");
 scanf("%d",&a);
 }
